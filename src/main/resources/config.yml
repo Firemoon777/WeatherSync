@@ -1,0 +1,23 @@
+# Is plugin enabled or not
+enabled: true
+
+# weatherapi.com API key. Free plan is enough
+api-key: ""
+
+# City for syncing weather and time. May be any weatherapi.com compatible query
+city: ""
+
+# World for syncing. Must be one of overworlds
+world: "world"
+
+# Plugin fetches sunset/sunrise time and current weather every X game ticks
+fetch-time: 72000
+
+# Is weather syncing enabled or not
+weather-enabled: false
+
+# Different weather like misty and cloud achieved through biome changing.
+weather-biome-enabled: false
+
+weather-biome-location-1: [0, 0, 0]
+weather-biome-location-2: [0, 0, 0]

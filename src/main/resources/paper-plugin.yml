@@ -1,0 +1,4 @@
+name: WeatherSync
+version: '1.0-SNAPSHOT'
+main: ru.f1remoon.weatherSync.WeatherSync
+api-version: '1.21'
